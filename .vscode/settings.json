@@ -1,0 +1,3 @@
+{
+  "rust-analyzer.cargo.features": ["wall/cpi", "wall/anchor-debug"]
+}

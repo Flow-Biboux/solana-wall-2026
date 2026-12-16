@@ -1,0 +1,24 @@
+[package]
+name = "wall"
+version = "0.1.0"
+description = "The 2026 Wall: a tiny Anchor program where everyone can leave a message"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "wall"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+anchor-debug = []
+idl-build = ["anchor-lang/idl-build"]
+
+[dependencies]
+anchor-lang = { version = "1.2.2", features = ["init-if-needed"] }
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }

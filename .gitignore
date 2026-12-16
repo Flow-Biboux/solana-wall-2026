@@ -1,0 +1,12 @@
+target/
+node_modules/
+.anchor/
+test-ledger/
+*.keypair.json
+*-keypair.json
+keys/
+.env
+.env.*
+id.json
+dist/
+.DS_Store

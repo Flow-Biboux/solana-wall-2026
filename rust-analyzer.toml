@@ -1,0 +1,6 @@
+# Anchor maps handler and account spans into #[cfg(feature = "cpi")] and
+# #[cfg(feature = "anchor-debug")]. Enable both for analysis only.
+# `anchor build` does not read this file. `cpi` still implies `no-entrypoint`
+# on a real build, so it stays off the default feature set.
+[cargo]
+features = ["wall/cpi", "wall/anchor-debug"]
